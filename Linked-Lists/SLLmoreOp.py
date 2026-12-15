@@ -55,7 +55,7 @@ class LinkedList:
     def Del_first(self):
         if self.head is None:
             return
-            self.head=self.head.next
+        self.head=self.head.next
 
     def Del_Last(self):
         if self.head is None:
@@ -64,8 +64,8 @@ class LinkedList:
         if self.head.next is None:
             self.head = None
             return
+            
         temp = self.head
-
         while temp.next.next:
             temp = temp.next
 
